@@ -16,6 +16,6 @@ DINOv2 ViT-S/14로 폐기물 이미지 12개 클래스를 분류합니다. Kaggl
 
 - [보고서](2차_해커톤_DINOv2_226_결과보고서_실험과정보강.docx)에 데이터 출처, 탐색적 데이터 분석, 학습 과정, 하이퍼파라미터 비교와 채점 결과를 정리했습니다.
 - [model.py](model.py)에 평가용 모델 구조와 전처리 함수가 있습니다. PyTorch와 timm 1.0.31을 사용합니다.
-- [weights.pt](weights.pt)는 #226의 학습 가중치입니다. 파일 크기는 86.6MB입니다.
+- [weights.pt](weights.pt)는 #226의 학습 가중치입니다. 파일 크기는 86.6MB입니다.채점사이트 제출 #226에 사용한 가중치입니다. `2nd_model.py`와 함께 사용합니다. https://drive.google.com/file/d/13O0Sukans6KoCTGGekIGxTarn79l_qeF/view?usp=sharing
 
 채점사이트에 제출할 때는 `model.py`와 `weights.pt`를 같은 제출에 올립니다. 평가 시 `load_model`이 모델 구조를 생성한 뒤 이 가중치를 불러옵니다.
